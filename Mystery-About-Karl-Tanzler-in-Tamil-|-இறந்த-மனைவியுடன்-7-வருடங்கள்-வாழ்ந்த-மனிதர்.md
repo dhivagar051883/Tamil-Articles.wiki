@@ -1,0 +1,1 @@
+[Mystery About Karl Tanzler in Tamil | இறந்த மனைவியுடன் 7 வருடங்கள் வாழ்ந்த மனிதர்](https://www.mediumfact.site/2023/05/mystery-about-karl-tanzler-in-tamil-7.html)
