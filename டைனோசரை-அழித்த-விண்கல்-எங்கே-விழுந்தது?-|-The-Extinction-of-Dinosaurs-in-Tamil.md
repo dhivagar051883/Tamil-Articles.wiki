@@ -1,0 +1,1 @@
+[டைனோசரை அழித்த விண்கல் எங்கே விழுந்தது? | The Extinction of Dinosaurs in Tamil](https://www.mediumfact.site/2023/05/facts-about-dinosaur-in-tamil.html)
